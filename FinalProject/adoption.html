@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Cats | Adoption</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="index.html">My Favorite Cats</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="my-cats.html">My Cats</a></li>
+                <li><a href="why-cats.html">Why Cats?</a></li>
+                <li><a href="cat-care.html">Cat Care</a></li>
+                <li><a class="active" href="adoption.html">Adoption</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Adoption Preparation -->
+        <section class="adoption-preparation">
+
+            <div class="page-intro">
+                <p class="eyebrow">Give a little love</p>
+                <h1>Find Your New Best Friend</h1>
+                <p>
+                    Bringing a cat into your life can be such a
+                    rewarding experience. There are so many cats
+                    waiting for loving homes, and adoption is a
+                    wonderful way to give one a second chance.
+                </p>
+            </div>
+
+            <div class="adoption-feature">
+
+                <img src="images/bennie.jpg" alt="Bennie resting comfortably at home">
+
+                <div>
+                    <h2>Before You Adopt</h2>
+
+                    <p>
+                        As much as I love having cats, I know how
+                        important it is to be prepared. Bringing
+                        home a pet is a long-term commitment, and
+                        every cat deserves a safe and loving home.
+                    </p>
+
+                    <p>
+                        Take a moment to think about your lifestyle,
+                        finances, living situation, and whether you
+                        are ready to care for a cat.
+                    </p>
+
+                    <a class="button" href="cat-care.html">
+                        Learn About Cat Care
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="adoption-checklist">
+
+                <h2>Are You Ready to Adopt?</h2>
+
+                <p>
+                    Use this checklist to think about whether
+                    you are ready to welcome a new cat into your home.
+                </p>
+
+                <p id="adoptionCount" aria-live="polite">
+                    0 of 8 items completed
+                </p>
+
+                <progress id="adoptionProgress" value="0" max="8"
+                          aria-label="Adoption preparation progress">
+                </progress>
+
+                <div id="adoptionChecklist">
+
+                    <label>
+                        <input type="checkbox">
+                        My housing allows cats.
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        Everyone in my household agrees to adopting.
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        I can afford food, litter, and supplies.
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        I have a plan for routine and emergency veterinary care.
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        I have time for daily care and attention.
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        I have a safe and comfortable space for a cat.
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        I have a plan for pet care when I travel.
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        I am prepared for a long-term commitment.
+                    </label>
+
+                </div>
+
+                <button class="button" id="resetAdoption" type="button">
+                    Reset Checklist
+                </button>
+
+                <p class="resource-note">
+                    This checklist is a starting point, not a guarantee
+                    that adoption is the right decision for you.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Adoption Process -->
+        <section class="adoption-process">
+
+            <h2>The Adoption Process</h2>
+
+            <p>
+                Every shelter is a little different, but here is
+                what you can generally expect when adopting a cat.
+            </p>
+
+            <div class="adoption-steps">
+
+                <article class="adoption-step">
+                    <span class="step-number">01</span>
+
+                    <div>
+                        <h3>Explore Available Cats</h3>
+                        <p>
+                            Visit local shelter websites and look
+                            through their available cats. Consider
+                            their age, personality, and individual
+                            care needs.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="adoption-step">
+                    <span class="step-number">02</span>
+
+                    <div>
+                        <h3>Meet Your Potential Companion</h3>
+                        <p>
+                            Spend some time getting to know the cat.
+                            Ask shelter staff about their personality,
+                            medical history, and compatibility with
+                            other pets.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="adoption-step">
+                    <span class="step-number">03</span>
+
+                    <div>
+                        <h3>Complete the Adoption Application</h3>
+                        <p>
+                            Follow the shelter's application process
+                            and ask about adoption fees, vaccinations,
+                            microchipping, and spaying or neutering.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="adoption-step">
+                    <span class="step-number">04</span>
+
+                    <div>
+                        <h3>Prepare Your Home</h3>
+                        <p>
+                            Gather your supplies and create a quiet,
+                            comfortable space where your new cat
+                            can adjust at their own pace.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="adoption-step">
+                    <span class="step-number">05</span>
+
+                    <div>
+                        <h3>Welcome Them Home</h3>
+                        <p>
+                            Be patient, establish a routine, and
+                            give your cat time to build trust.
+                            Introduce other pets gradually and
+                            schedule a veterinary visit.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Local Adoption Resources -->
+        <section class="adoption-resources">
+
+            <div class="wellness-intro">
+                <p class="eyebrow">Support local shelters</p>
+                <h2>Adopt in Missoula</h2>
+
+                <p>
+                    If you live in Missoula, Montana, these local
+                    organizations are great places to start your
+                    search for a new furry friend.
+                </p>
+            </div>
+
+            <div class="shelter-grid">
+
+                <article class="shelter-card">
+
+                    <p class="eyebrow">Missoula, Montana</p>
+                    <h3>Humane Society of Western Montana</h3>
+
+                    <p>
+                        A local animal shelter that helps cats and
+                        dogs find loving homes and provides resources
+                        for pets and their families.
+                    </p>
+
+                    <a class="button"
+                       href="https://myhswm.org/cats/"
+                       target="_blank" rel="noopener noreferrer">
+                        View Adoptable Cats &rarr;
+                    </a>
+
+                </article>
+
+                <article class="shelter-card">
+
+                    <p class="eyebrow">Missoula, Montana</p>
+                    <h3>AniMeals Adoption Center</h3>
+
+                    <p>
+                        A local no-kill cat adoption center and
+                        animal food bank dedicated to helping
+                        cats in need.
+                    </p>
+
+                    <a class="button"
+                       href="https://www.animeals.com/adopt"
+                       target="_blank" rel="noopener noreferrer">
+                        View Adoptable Cats &rarr;
+                    </a>
+
+                </article>
+
+                <article class="shelter-card">
+
+                    <p class="eyebrow">Missoula, Montana</p>
+                    <h3>Missoula Animal Services</h3>
+
+                    <p>
+                        A community animal shelter that helps
+                        lost and homeless animals find safe
+                        and permanent homes.
+                    </p>
+
+                    <a class="button"
+                       href="https://www.missoulapublichealth.org/animals/adopt-a-pet/"
+                       target="_blank" rel="noopener noreferrer">
+                        Explore Adoption &rarr;
+                    </a>
+
+                </article>
+
+            </div>
+
+            <div class="adoption-message">
+
+                <h2>Not Ready to Adopt?</h2>
+
+                <p>
+                    You can still make a difference by volunteering,
+                    fostering, donating supplies, or sharing
+                    adoptable cats with friends and family.
+                    Every little bit helps.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>My Favorite Cats</h3>
+        <p>Made with love for all the little paws in our lives.</p>
+        <p>&copy; 2026 Sophie Guilliams | Web Design Final Project</p>
+    </footer>
+
+</body>
+</html>

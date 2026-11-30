@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Cats | Cat Care</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="logo" href="index.html">My Favorite Cats</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="my-cats.html">My Cats</a></li>
+                <li><a href="why-cats.html">Why Cats?</a></li>
+                <li><a class="active" href="cat-care.html">Cat Care</a></li>
+                <li><a href="adoption.html">Adoption</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Cat Essentials Checklist -->
+        <section class="cat-essentials">
+
+            <div class="page-intro">
+                <p class="eyebrow">Happy cats, happy homes</p>
+                <h1>Caring for Your Cat</h1>
+                <p>
+                    Having a cat is one of my favorite things
+                    about life, but it also comes with a lot of
+                    responsibility. Here are some of the basics
+                    for keeping your furry friend happy, healthy,
+                    and comfortable.
+                </p>
+            </div>
+
+            <div class="essentials-layout">
+
+                <div class="essentials-image">
+                    <img src="images/maple.jpg" alt="Maple looking comfortable at home">
+
+                    <div class="care-tip">
+                        <h3>A little tip!</h3>
+                        <p>
+                            A good rule is to have one litter box
+                            per cat, plus one extra. If you have
+                            three cats like me, that means four
+                            litter boxes.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="essentials-checklist">
+
+                    <h2>New Cat Essentials</h2>
+
+                    <p>
+                        Getting ready to bring a cat home?
+                        Use this checklist to make sure you have
+                        the basics covered.
+                    </p>
+
+                    <div class="checklist-progress">
+                        <p id="checklistCount" aria-live="polite">
+                            0 of 10 items ready
+                        </p>
+
+                        <progress id="careProgress" value="0" max="10">
+                            0 of 10
+                        </progress>
+                    </div>
+
+                    <div id="careChecklist">
+
+                        <label>
+                            <input type="checkbox">
+                            Age-appropriate cat food
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Food and water bowls
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Litter boxes
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Cat litter and litter scoop
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Scratching post
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Toys for playtime
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Cozy bed or hiding space
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Secure cat carrier
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Brush and nail clippers
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Veterinary appointment
+                        </label>
+
+                    </div>
+
+                    <button id="resetChecklist" class="button" type="button">
+                        Reset Checklist
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Daily Care Guide -->
+        <section class="care-routine">
+
+            <h2>Creating a Care Routine</h2>
+
+            <p>
+                A consistent routine can make caring for your
+                cat easier and help them feel secure at home.
+            </p>
+
+            <div class="routine-grid">
+
+                <article class="routine-card">
+
+                    <p class="eyebrow">Every day</p>
+                    <h3>Daily Care</h3>
+
+                    <ul>
+                        <li>Feed appropriate portions of cat food.</li>
+                        <li>Provide clean, fresh water.</li>
+                        <li>Scoop the litter boxes.</li>
+                        <li>Wash food and water bowls.</li>
+                        <li>Spend time playing together.</li>
+                        <li>Watch for changes in behavior.</li>
+                    </ul>
+
+                </article>
+
+                <article class="routine-card">
+
+                    <p class="eyebrow">Every week</p>
+                    <h3>Weekly Care</h3>
+
+                    <ul>
+                        <li>Brush your cat as needed.</li>
+                        <li>Clean bedding and favorite resting areas.</li>
+                        <li>Check toys for damage.</li>
+                        <li>Rotate toys to keep playtime interesting.</li>
+                        <li>Clean litter boxes as needed.</li>
+                    </ul>
+
+                </article>
+
+                <article class="routine-card">
+
+                    <p class="eyebrow">Regularly</p>
+                    <h3>Ongoing Care</h3>
+
+                    <ul>
+                        <li>Check and trim nails when needed.</li>
+                        <li>Monitor your cat's weight.</li>
+                        <li>Restock food and litter.</li>
+                        <li>Keep up with veterinary appointments.</li>
+                        <li>Follow recommended parasite prevention.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Health and Wellness -->
+        <section class="cat-wellness">
+
+            <div class="wellness-intro">
+                <p class="eyebrow">A little extra love</p>
+                <h2>Health and Wellness</h2>
+
+                <p>
+                    Taking care of a cat means more than providing
+                    food and water. Their physical and emotional
+                    well-being are important too.
+                </p>
+            </div>
+
+            <div class="wellness-grid">
+
+                <article class="wellness-card">
+                    <h3>Nutrition</h3>
+                    <p>
+                        Choose a complete and balanced cat food
+                        appropriate for your cat's age and health.
+                        Always provide fresh water and talk to your
+                        veterinarian about appropriate portions.
+                    </p>
+                </article>
+
+                <article class="wellness-card">
+                    <h3>Veterinary Care</h3>
+                    <p>
+                        Regular veterinary visits help catch
+                        health problems early. Ask your veterinarian
+                        about vaccinations, dental care, spaying
+                        or neutering, and parasite prevention.
+                    </p>
+                </article>
+
+                <article class="wellness-card">
+                    <h3>Play and Enrichment</h3>
+                    <p>
+                        Scratching posts, climbing spaces, toys,
+                        and interactive play help keep cats active
+                        and mentally stimulated.
+                    </p>
+                </article>
+
+                <article class="wellness-card">
+                    <h3>Grooming</h3>
+                    <p>
+                        Regular brushing can help reduce loose
+                        fur and prevent tangles. Some cats need
+                        more frequent brushing than others.
+                    </p>
+                </article>
+
+                <article class="wellness-card">
+                    <h3>A Safe Home</h3>
+                    <p>
+                        Keep toxic plants, medications, cleaning
+                        products, and dangerous small objects
+                        away from your cat. Provide safe places
+                        to hide, sleep, and explore.
+                    </p>
+                </article>
+
+                <article class="wellness-card">
+                    <h3>Knowing Your Cat</h3>
+                    <p>
+                        Pay attention to changes in appetite,
+                        energy, litter box habits, and behavior.
+                        Contact your veterinarian if something
+                        seems unusual. Difficulty breathing or
+                        being unable to urinate requires
+                        emergency veterinary care.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="care-resources">
+
+                <h3>Helpful Cat Care Resources</h3>
+
+                <p>
+                    These are great places to learn more about
+                    keeping your cat happy and healthy.
+                </p>
+
+                <a href="https://www.aspca.org/pet-care/cat-care/general-cat-care"
+                   target="_blank" rel="noopener noreferrer">
+                    ASPCA General Cat Care &rarr;
+                </a>
+
+                <a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center"
+                   target="_blank" rel="noopener noreferrer">
+                    Cornell Feline Health Center &rarr;
+                </a>
+
+                <p class="resource-note">
+                    This page provides general educational information
+                    and is not a substitute for veterinary advice.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>My Favorite Cats</h3>
+        <p>Made with love for all the little paws in our lives.</p>
+        <p>&copy; 2026 Sophie Guilliams | Web Design Final Project</p>
+    </footer>
+
+</body>
+</html>

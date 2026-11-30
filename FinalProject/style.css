@@ -1,0 +1,1225 @@
+
+:root {
+    --cream: #FAF6EF;
+    --sage: #A9B59A;
+    --pink: #D9B2AD;
+    --brown: #796456;
+    --charcoal: #30302D;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--cream);
+    color: var(--charcoal);
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    line-height: 1.2;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Navigation */
+
+header {
+    background-color: var(--cream);
+    border-bottom: 1px solid #DED8CF;
+}
+
+nav {
+    max-width: 1300px;
+    margin: auto;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav ul a:hover,
+nav ul a.active {
+    color: var(--brown);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Welcome Hero */
+
+.hero {
+    max-width: 1300px;
+    margin: auto;
+    padding: 65px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.eyebrow {
+    color: var(--brown);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 72px);
+    margin: 20px 0;
+}
+
+.hero-text p {
+    max-width: 500px;
+}
+
+.hero-image img {
+    height: 480px;
+    object-fit: cover;
+    border-radius: 180px 180px 15px 15px;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--sage);
+    color: var(--charcoal);
+    padding: 13px 27px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: var(--pink);
+}
+
+/* Quote */
+
+.quote {
+    background-color: var(--sage);
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.quote p {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 26px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Navigation Cards */
+
+.explore {
+    max-width: 1300px;
+    margin: auto;
+    padding: 65px 40px;
+    text-align: center;
+}
+
+.explore h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid #DED8CF;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 23px;
+    margin: 0;
+}
+
+.card-content a {
+    color: var(--brown);
+    font-weight: 700;
+}
+
+/* Footer */
+
+footer {
+    background-color: #E9E1D6;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin: 0;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--brown);
+    outline-offset: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 35px 20px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    nav {
+        padding: 20px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .explore {
+        padding: 40px 20px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none;
+    }
+}
+
+/* Shared Page Introduction */
+
+.page-intro {
+    max-width: 750px;
+    margin: auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-intro h1 {
+    font-size: clamp(40px, 5vw, 60px);
+    margin: 15px 0;
+}
+
+.page-intro p {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Cat Profiles */
+
+.cat-profiles {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 40px 65px;
+}
+
+.cat-profile {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.cat-profile:last-child {
+    margin-bottom: 0;
+}
+
+.cat-profile img {
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.cat-profile.reverse img {
+    order: 2;
+}
+
+.profile-text h2 {
+    font-size: 48px;
+    margin: 10px 0 20px;
+}
+
+.profile-text p {
+    max-width: 450px;
+}
+
+/* Photo Gallery */
+
+.cat-gallery {
+    background-color: #E9E1D6;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.cat-gallery h2 {
+    font-size: 36px;
+    margin: 0 0 15px;
+}
+
+.gallery-grid {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gallery-grid figure {
+    background-color: var(--white);
+    padding: 12px 12px 20px;
+    margin: 0;
+    border-radius: 4px;
+}
+
+.gallery-grid img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.gallery-grid figcaption {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 20px;
+    padding-top: 12px;
+}
+
+/* Personality Comparison */
+
+.comparison {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 40px;
+    text-align: center;
+}
+
+.comparison h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.cat-table {
+    width: 100%;
+    min-width: 500px;
+    border-collapse: collapse;
+    background-color: var(--white);
+}
+
+.cat-table th,
+.cat-table td {
+    padding: 18px;
+    border: 1px solid #DED8CF;
+    text-align: center;
+}
+
+.cat-table thead {
+    background-color: var(--sage);
+}
+
+.cat-table tbody th {
+    background-color: #F0E9DF;
+    text-align: left;
+}
+
+.cat-table tbody tr:nth-child(even) td {
+    background-color: #FAF6EF;
+}
+
+/* My Cats Responsive Design */
+
+@media (max-width: 900px) {
+    .cat-profile {
+        gap: 30px;
+    }
+
+    .cat-profile img {
+        height: 350px;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cat-profiles {
+        padding: 0 20px 40px;
+    }
+
+    .cat-profile {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 40px;
+    }
+
+    .cat-profile.reverse img {
+        order: 0;
+    }
+
+    .profile-text h2 {
+        font-size: 36px;
+    }
+
+    .cat-gallery {
+        padding: 40px 20px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 350px;
+    }
+
+    .comparison {
+        padding: 40px 20px;
+    }
+}
+
+/* Why Cats Page */
+
+.cat-benefits {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 40px 65px;
+}
+
+.benefits-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.benefits-feature img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.benefits-feature h2 {
+    font-size: 38px;
+    margin-top: 0;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.benefit-card {
+    background-color: var(--white);
+    border: 1px solid #DED8CF;
+    border-top: 5px solid var(--sage);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.benefit-card h3 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.benefit-card p {
+    margin-bottom: 0;
+}
+
+/* Cat Facts */
+
+.cat-facts {
+    background-color: #E9E1D6;
+    padding: 65px 40px;
+    text-align: center;
+}
+
+.cat-facts h2 {
+    font-size: 38px;
+    margin: 0;
+}
+
+.facts-grid {
+    max-width: 1100px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.fact-card {
+    background-color: var(--cream);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.fact-number {
+    font-family: "Playfair Display", Georgia, serif;
+    color: var(--brown);
+    font-size: 32px;
+}
+
+.fact-card h3 {
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.fact-card p {
+    margin-bottom: 0;
+}
+
+/* Interactive Cat Survey */
+
+.cat-survey {
+    padding: 65px 20px;
+}
+
+.survey-container {
+    max-width: 750px;
+    margin: auto;
+    padding: 45px;
+    background-color: var(--white);
+    border: 1px solid #DED8CF;
+    border-radius: 12px;
+}
+
+.survey-container h2 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.survey-container fieldset {
+    border: 0;
+    padding: 0;
+    margin: 30px 0;
+}
+
+.survey-container legend {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.survey-container label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background-color: var(--cream);
+    border: 1px solid #DED8CF;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.survey-container label:hover {
+    background-color: #E7EDDF;
+}
+
+.survey-container input[type="radio"] {
+    accent-color: #627653;
+    width: 17px;
+    height: 17px;
+}
+
+.survey-container button {
+    font-family: "Lato", sans-serif;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+.reset-button {
+    background: none;
+    color: var(--brown);
+    text-decoration: underline;
+    padding: 13px;
+}
+
+#quizResult {
+    background-color: #E7EDDF;
+    border-left: 5px solid var(--sage);
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 5px;
+}
+
+#quizResult h3 {
+    font-size: 26px;
+    margin-top: 0;
+}
+
+.survey-note {
+    font-size: 13px;
+    color: var(--brown);
+    margin-top: 30px;
+}
+
+/* Why Cats Responsive Design */
+
+@media (max-width: 900px) {
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .facts-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefits-feature {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cat-benefits {
+        padding: 0 20px 40px;
+    }
+
+    .benefits-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-feature img {
+        height: 320px;
+    }
+
+    .benefits-grid,
+    .facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cat-facts {
+        padding: 40px 20px;
+    }
+
+    .cat-survey {
+        padding: 40px 20px;
+    }
+
+    .survey-container {
+        padding: 25px;
+    }
+
+    .survey-container h2 {
+        font-size: 30px;
+    }
+}
+
+/* Cat Care Page */
+
+.cat-essentials {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 40px 65px;
+}
+
+.essentials-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 45px;
+}
+
+.essentials-image img {
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.care-tip {
+    background-color: var(--sage);
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.care-tip h3 {
+    font-size: 25px;
+    margin: 0 0 10px;
+}
+
+.care-tip p {
+    margin-bottom: 0;
+}
+
+/* Interactive Checklist */
+
+.essentials-checklist {
+    background-color: var(--white);
+    border: 1px solid #DED8CF;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.essentials-checklist h2 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.checklist-progress {
+    margin: 25px 0;
+}
+
+.checklist-progress p {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--brown);
+    margin-bottom: 8px;
+}
+
+.checklist-progress progress {
+    width: 100%;
+    height: 14px;
+    accent-color: #627653;
+}
+
+#careChecklist label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px;
+    margin-bottom: 8px;
+    background-color: var(--cream);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#careChecklist label:hover {
+    background-color: #E7EDDF;
+}
+
+#careChecklist input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: #627653;
+}
+
+#careChecklist label.completed {
+    background-color: #E7EDDF;
+    text-decoration: line-through;
+    color: #53604D;
+}
+
+#resetChecklist {
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Daily Care Routine */
+
+.care-routine {
+    background-color: #E9E1D6;
+    padding: 65px 40px;
+    text-align: center;
+}
+
+.care-routine h2 {
+    font-size: 38px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.routine-grid {
+    max-width: 1150px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.routine-card {
+    background-color: var(--cream);
+    border-top: 5px solid var(--sage);
+    border-radius: 8px;
+    padding: 28px;
+    text-align: left;
+}
+
+.routine-card h3 {
+    font-size: 27px;
+    margin: 10px 0 20px;
+}
+
+.routine-card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.routine-card li {
+    padding-bottom: 10px;
+}
+
+.routine-card li::marker {
+    color: #627653;
+}
+
+/* Health and Wellness */
+
+.cat-wellness {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 40px;
+}
+
+.wellness-intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.wellness-intro h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.wellness-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.wellness-card {
+    background-color: var(--white);
+    border: 1px solid #DED8CF;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.wellness-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.wellness-card p {
+    margin-bottom: 0;
+}
+
+/* Educational Resources */
+
+.care-resources {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #E7EDDF;
+    border-radius: 8px;
+}
+
+.care-resources h3 {
+    font-size: 26px;
+    margin-top: 0;
+}
+
+.care-resources a {
+    display: block;
+    margin: 12px 0;
+    font-weight: 700;
+    color: #46553D;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.care-resources a:hover {
+    color: var(--brown);
+}
+
+.resource-note {
+    font-size: 13px;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+/* Cat Care Responsive Design */
+
+@media (max-width: 900px) {
+    .essentials-layout {
+        gap: 25px;
+    }
+
+    .routine-grid,
+    .wellness-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .essentials-image img {
+        height: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cat-essentials {
+        padding: 0 20px 40px;
+    }
+
+    .essentials-layout,
+    .routine-grid,
+    .wellness-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .essentials-checklist {
+        padding: 25px;
+    }
+
+    .care-routine,
+    .cat-wellness {
+        padding: 40px 20px;
+    }
+
+    .essentials-image img {
+        height: 350px;
+    }
+
+    .care-resources {
+        padding: 25px;
+    }
+}
+
+/* Adoption Page */
+
+.adoption-preparation {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 40px 65px;
+}
+
+.adoption-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.adoption-feature img {
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.adoption-feature h2 {
+    font-size: 38px;
+    margin-top: 0;
+}
+
+/* Adoption Checklist */
+
+.adoption-checklist {
+    max-width: 850px;
+    margin: auto;
+    background-color: var(--white);
+    border: 1px solid #DED8CF;
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.adoption-checklist h2 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+#adoptionCount {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--brown);
+    margin-bottom: 8px;
+}
+
+#adoptionProgress {
+    width: 100%;
+    height: 14px;
+    accent-color: #627653;
+    margin-bottom: 25px;
+}
+
+#adoptionChecklist label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    margin-bottom: 10px;
+    background-color: var(--cream);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#adoptionChecklist label:hover {
+    background-color: #E7EDDF;
+}
+
+#adoptionChecklist input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: #627653;
+}
+
+#adoptionChecklist label.completed {
+    background-color: #E7EDDF;
+    text-decoration: line-through;
+    color: #53604D;
+}
+
+#resetAdoption {
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Adoption Process */
+
+.adoption-process {
+    background-color: #E9E1D6;
+    padding: 65px 40px;
+    text-align: center;
+}
+
+.adoption-process h2 {
+    font-size: 38px;
+    margin-top: 0;
+}
+
+.adoption-steps {
+    max-width: 850px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.adoption-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid #CFC6B9;
+}
+
+.adoption-step:last-child {
+    border-bottom: none;
+}
+
+.step-number {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    background-color: var(--sage);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.adoption-step h3 {
+    font-size: 25px;
+    margin: 0 0 10px;
+}
+
+.adoption-step p {
+    margin: 0;
+}
+
+/* Local Shelters */
+
+.adoption-resources {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 40px;
+}
+
+.shelter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.shelter-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--white);
+    border: 1px solid #DED8CF;
+    border-top: 5px solid var(--sage);
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.shelter-card h3 {
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+.shelter-card .eyebrow {
+    font-size: 11px;
+    margin-top: 0;
+}
+
+.shelter-card .button {
+    margin-top: auto;
+    font-size: 14px;
+    text-align: center;
+}
+
+.adoption-message {
+    background-color: var(--pink);
+    border-radius: 10px;
+    padding: 35px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+.adoption-message h2 {
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.adoption-message p {
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Adoption Responsive Design */
+
+@media (max-width: 900px) {
+
+    .adoption-feature {
+        gap: 30px;
+    }
+
+    .shelter-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .adoption-feature img {
+        height: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .adoption-preparation {
+        padding: 0 20px 40px;
+    }
+
+    .adoption-feature,
+    .shelter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adoption-checklist {
+        padding: 25px;
+    }
+
+    .adoption-feature img {
+        height: 350px;
+    }
+
+    .adoption-process,
+    .adoption-resources {
+        padding: 40px 20px;
+    }
+
+    .adoption-step {
+        gap: 15px;
+    }
+
+    .step-number {
+        width: 42px;
+        height: 42px;
+        font-size: 19px;
+    }
+
+    .adoption-message {
+        padding: 25px;
+    }
+}
