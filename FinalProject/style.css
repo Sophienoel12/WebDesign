@@ -1223,3 +1223,64 @@ a:focus-visible {
         padding: 25px;
     }
 }
+
+/* Updated Photo Gallery */
+
+.gallery-grid {
+    display: block;
+    columns: 3;
+    column-gap: 24px;
+}
+
+.gallery-grid figure {
+    break-inside: avoid;
+    margin: 0 0 24px;
+    padding: 12px 12px 20px;
+    background-color: var(--white);
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(48, 48, 45, 0.06);
+}
+
+.gallery-grid img {
+    height: auto;
+    width: 100%;
+    border-radius: 3px;
+}
+
+.gallery-grid figcaption {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 16px;
+    padding-top: 12px;
+    text-align: center;
+}
+
+/* Homepage Family Photograph */
+
+.hero-image img {
+    height: 550px;
+    object-fit: contain;
+    background-color: #E9E1D6;
+    border-radius: 15px;
+}
+
+/* Responsive Gallery */
+
+@media (max-width: 900px) {
+
+    .gallery-grid {
+        columns: 2;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .gallery-grid {
+        columns: 1;
+    }
+
+    .hero-image img {
+        height: auto;
+    }
+
+}
