@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Favorite Cats | Home</title>
+
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
@@ -31,23 +32,55 @@
         <section class="hero">
             <div class="hero-text">
                 <p class="eyebrow">Welcome to my little cat corner</p>
+
                 <h1>Life is better with cats.</h1>
-<p>
-    Meet my three cats, Bennie, Honey, and Maple!
-    This little corner of the internet is dedicated
-    to my love for cats, their unique personalities,
-    and everything that makes them wonderful companions.
-    Whether you're already a cat owner or thinking about
-    adopting, there's something here for you.
-</p>
+
+                <p>
+                    Meet my three cats, Bennie, Honey, and Maple!
+                    This little corner of the internet is dedicated
+                    to my love for cats, their unique personalities,
+                    and everything that makes them wonderful companions.
+                    Whether you're already a cat owner or thinking about
+                    adopting, there's something here for you.
+                </p>
+
                 <a class="button" href="my-cats.html">Meet My Cats</a>
             </div>
 
             <div class="hero-image">
-    <img src="images/family-all-cats.jpg"
-         alt="Our family with all three cats">
-</div>
+                <img src="images/family-all-cats.jpg"
+                     alt="Our family with all three cats">
+            </div>
         </section>
+
+        <!-- Moving Cat Banner -->
+        <div class="cat-banner">
+
+            <div class="cat-banner-window">
+                <div class="cat-banner-track">
+
+                    <div class="cat-banner-group">
+                        Bennie ✦ Honey ✦ Maple ✦
+                        Purrs &amp; Paws ✦
+                        Adopt, Don't Shop ✦
+                        Life Is Better With Cats ✦
+                    </div>
+
+                    <div class="cat-banner-group" aria-hidden="true">
+                        Bennie ✦ Honey ✦ Maple ✦
+                        Purrs &amp; Paws ✦
+                        Adopt, Don't Shop ✦
+                        Life Is Better With Cats ✦
+                    </div>
+
+                </div>
+            </div>
+
+            <button class="cat-banner-toggle" type="button" hidden>
+                Pause
+            </button>
+
+        </div>
 
         <!-- Quote -->
         <section class="quote">
@@ -56,49 +89,58 @@
 
         <!-- Navigation Cards -->
         <section class="explore">
+
             <h2>Explore the Cat Corner</h2>
+
             <p>Get to know my cats and learn a little more about yours.</p>
 
-           
-<div class="card-grid">
+            <div class="card-grid">
 
-    <article class="card">
-        <img src="images/maple-portrait.jpg" alt="Maple posing for the camera">
-        <div class="card-content">
-            <h3>Meet My Cats</h3>
-            <p>Get to know Bennie, Honey, and Maple.</p>
-            <a href="my-cats.html">Meet them &rarr;</a>
-        </div>
-    </article>
+                <article class="card">
+                    <img src="images/maple-portrait.jpg"
+                         alt="Maple posing for the camera">
 
-    <article class="card">
-        <img src="images/maple-napping.jpg" alt="Maple taking a nap">
-        <div class="card-content">
-            <h3>Why Cats?</h3>
-            <p>Discover what makes cats such wonderful pets.</p>
-            <a href="why-cats.html">Learn more &rarr;</a>
-        </div>
-    </article>
+                    <div class="card-content">
+                        <h3>Meet My Cats</h3>
+                        <p>Get to know Bennie, Honey, and Maple.</p>
+                        <a href="my-cats.html">Meet them &rarr;</a>
+                    </div>
+                </article>
 
-    <article class="card">
-        <img src="images/bennie-scratcher.jpg" alt="Bennie relaxing in his scratching bed">
-        <div class="card-content">
-            <h3>Cat Care</h3>
-            <p>Learn how to keep your cat happy and healthy.</p>
-            <a href="cat-care.html">Explore cat care &rarr;</a>
-        </div>
-    </article>
+                <article class="card">
+                    <img src="images/maple-napping.jpg"
+                         alt="Maple taking a nap">
 
-    <article class="card">
-        <img src="images/honey-maple-blanket.jpg" alt="Honey and Maple relaxing together">
-        <div class="card-content">
-            <h3>Adoption</h3>
-            <p>Find out how to welcome a new cat into your life.</p>
-            <a href="adoption.html">Start here &rarr;</a>
-        </div>
-    </article>
+                    <div class="card-content">
+                        <h3>Why Cats?</h3>
+                        <p>Discover what makes cats such wonderful pets.</p>
+                        <a href="why-cats.html">Learn more &rarr;</a>
+                    </div>
+                </article>
 
-</div>
+                <article class="card">
+                    <img src="images/bennie-scratcher.jpg"
+                         alt="Bennie relaxing in his scratching bed">
+
+                    <div class="card-content">
+                        <h3>Cat Care</h3>
+                        <p>Learn how to keep your cat happy and healthy.</p>
+                        <a href="cat-care.html">Explore cat care &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="images/honey-maple-blanket.jpg"
+                         alt="Honey and Maple relaxing together">
+
+                    <div class="card-content">
+                        <h3>Adoption</h3>
+                        <p>Find out how to welcome a new cat into your life.</p>
+                        <a href="adoption.html">Start here &rarr;</a>
+                    </div>
+                </article>
+
+            </div>
 
         </section>
 
@@ -109,6 +151,32 @@
         <p>Made with love for all the little paws in our lives.</p>
         <p>&copy; 2026 Sophie Guilliams | Web Design Final Project</p>
     </footer>
+
+    <!-- Moving Banner JavaScript -->
+    <script>
+        const catBanner = document.querySelector('.cat-banner-track');
+        const catToggle = document.querySelector('.cat-banner-toggle');
+
+        if (catBanner && catToggle) {
+
+            catBanner.classList.add('motion-ready');
+            catToggle.hidden = false;
+
+            catToggle.addEventListener('click', () => {
+
+                const paused = catBanner.classList.toggle('paused');
+
+                catToggle.textContent = paused ? 'Play' : 'Pause';
+
+                catToggle.setAttribute(
+                    'aria-label',
+                    paused ? 'Play moving banner' : 'Pause moving banner'
+                );
+
+            });
+
+        }
+    </script>
 
 </body>
 </html>

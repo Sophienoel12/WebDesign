@@ -1309,3 +1309,146 @@ a:focus-visible {
         animation: none;
     }
 }
+
+/* =================================
+   MOVING CAT BANNER
+================================= */
+
+.cat-banner {
+    background-color: #DCE4D3;
+    color: #344335;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cat-banner-window {
+    overflow: hidden;
+    flex: 1;
+    min-width: 0;
+}
+
+.cat-banner-track {
+    display: flex;
+    width: max-content;
+}
+
+.cat-banner-track.motion-ready {
+    animation: catScroll 25s linear infinite;
+}
+
+.cat-banner-group {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding-right: 30px;
+    font-family: 'Lato', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+@keyframes catScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause and Play Button */
+
+.cat-banner-toggle {
+    margin: 0 15px;
+    padding: 5px 12px;
+    background: transparent;
+    border: 1px solid #344335;
+    border-radius: 20px;
+    color: #344335;
+    font-family: 'Lato', sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.cat-banner-toggle:hover {
+    background-color: #344335;
+    color: white;
+}
+
+.cat-banner-track.motion-ready.paused {
+    animation-play-state: paused;
+}
+
+/* Mobile Banner */
+
+@media (max-width: 768px) {
+
+    .cat-banner {
+        padding: 10px 0;
+    }
+
+    .cat-banner-group {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .cat-banner-toggle {
+        margin: 0 8px;
+        font-size: 10px;
+    }
+
+}
+
+/* Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cat-banner-track.motion-ready {
+        animation: none;
+    }
+
+    .cat-banner-toggle {
+        display: none;
+    }
+
+}
+
+/* Static Banner When Motion Is Disabled */
+
+.cat-banner-track:not(.motion-ready) {
+    width: 100%;
+}
+
+.cat-banner-track:not(.motion-ready) .cat-banner-group {
+    white-space: normal;
+    flex-shrink: 1;
+    padding: 0 15px;
+}
+
+.cat-banner-track:not(.motion-ready) .cat-banner-group[aria-hidden="true"] {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cat-banner-track {
+        width: 100%;
+    }
+
+    .cat-banner-group {
+        white-space: normal;
+        flex-shrink: 1;
+        padding: 0 15px;
+    }
+
+    .cat-banner-group[aria-hidden="true"] {
+        display: none;
+    }
+
+}
