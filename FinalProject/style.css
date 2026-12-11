@@ -1309,25 +1309,25 @@ a:focus-visible {
         animation: none;
     }
 }
-
 /* =================================
    MOVING CAT BANNER
 ================================= */
 
 .cat-banner {
-    background-color: #DCE4D3;
-    color: #344335;
-    padding: 15px 0;
     display: flex;
     align-items: center;
+    background: #A8B69A;
+    color: #30302D;
     width: 100%;
+    padding: 16px 0;
+    overflow: hidden;
     box-sizing: border-box;
 }
 
 .cat-banner-window {
-    overflow: hidden;
     flex: 1;
     min-width: 0;
+    overflow: hidden;
 }
 
 .cat-banner-track {
@@ -1342,9 +1342,9 @@ a:focus-visible {
 .cat-banner-group {
     flex-shrink: 0;
     white-space: nowrap;
-    padding-right: 30px;
+    padding-right: 40px;
     font-family: 'Lato', sans-serif;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1360,37 +1360,35 @@ a:focus-visible {
     }
 }
 
-/* Pause and Play Button */
+/* Pause Button */
 
 .cat-banner-toggle {
-    margin: 0 15px;
-    padding: 5px 12px;
+    flex-shrink: 0;
+    margin: 0 20px;
+    padding: 6px 15px;
     background: transparent;
-    border: 1px solid #344335;
+    border: 1px solid #30302D;
     border-radius: 20px;
-    color: #344335;
+    color: #30302D;
     font-family: 'Lato', sans-serif;
-    font-size: 11px;
+    font-size: 12px;
     cursor: pointer;
-    transition: background-color 0.3s ease,
-                color 0.3s ease;
 }
 
 .cat-banner-toggle:hover {
-    background-color: #344335;
+    background: #30302D;
     color: white;
 }
 
-.cat-banner-track.motion-ready.paused {
+.cat-banner-track.paused {
     animation-play-state: paused;
 }
 
-/* Mobile Banner */
+/* Mobile */
 
 @media (max-width: 768px) {
-
     .cat-banner {
-        padding: 10px 0;
+        padding: 12px 0;
     }
 
     .cat-banner-group {
@@ -1399,45 +1397,15 @@ a:focus-visible {
     }
 
     .cat-banner-toggle {
-        margin: 0 8px;
-        font-size: 10px;
+        margin: 0 10px;
     }
-
 }
 
-/* Motion Accessibility */
+/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
-
     .cat-banner-track.motion-ready {
         animation: none;
-    }
-
-    .cat-banner-toggle {
-        display: none;
-    }
-
-}
-
-/* Static Banner When Motion Is Disabled */
-
-.cat-banner-track:not(.motion-ready) {
-    width: 100%;
-}
-
-.cat-banner-track:not(.motion-ready) .cat-banner-group {
-    white-space: normal;
-    flex-shrink: 1;
-    padding: 0 15px;
-}
-
-.cat-banner-track:not(.motion-ready) .cat-banner-group[aria-hidden="true"] {
-    display: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-
-    .cat-banner-track {
         width: 100%;
     }
 
@@ -1447,8 +1415,8 @@ a:focus-visible {
         padding: 0 15px;
     }
 
-    .cat-banner-group[aria-hidden="true"] {
+    .cat-banner-group[aria-hidden="true"],
+    .cat-banner-toggle {
         display: none;
     }
-
 }
